@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#176b50">
+<title>A MANO — Comprá cerca. Vendé cerca.</title>
+<style>
+:root{--g:#176b50;--g2:#22a06b;--dark:#123d30;--ink:#18251f;--muted:#68776f;--bg:#f5f8f5;--line:#e3ebe5;--white:#fff;--soft:#eaf4ed;--shadow:0 12px 35px #163c2b0d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:11px 15px;font-weight:700;background:var(--g);color:white}button:hover{filter:brightness(.96)}button:disabled{opacity:.45;cursor:not-allowed}.secondary{background:var(--soft);color:var(--g)}.outline{background:#fff;color:var(--ink);border:1px solid var(--line)}.danger{background:#fff0ef;color:#a3342c}.small{padding:7px 10px;font-size:13px}
+header{position:sticky;top:0;z-index:5;background:#ffffffed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.top{max-width:1180px;margin:auto;padding:12px 22px;display:flex;align-items:center;gap:20px}.logo{font-size:23px;font-weight:900;letter-spacing:-1px;color:var(--g);white-space:nowrap}.logo span{display:block;font-size:10px;letter-spacing:.5px;color:var(--muted);font-weight:650;margin-top:-5px}.nav{display:flex;gap:6px;margin-left:auto}.nav button{background:transparent;color:var(--muted);padding:9px 12px}.nav button.active{background:var(--soft);color:var(--g)}.wrap{max-width:1180px;margin:auto;padding:25px 22px}.hero{background:linear-gradient(115deg,#e4f2e9,#f5faf6 70%);border:1px solid #d9e9de;border-radius:25px;padding:clamp(23px,5vw,48px);display:grid;grid-template-columns:1.4fr .8fr;gap:20px;align-items:center}.eyebrow{color:var(--g);font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase}.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.04;letter-spacing:-2px;margin:9px 0 12px;max-width:620px}.hero p{color:#53665b;max-width:540px;margin:0 0 20px}.hero-art{min-height:190px;border-radius:22px;background:linear-gradient(145deg,#176b50,#0f4937);display:grid;place-items:center;color:#fff;font-size:90px;position:relative;overflow:hidden}.hero-art:after{content:"";position:absolute;width:190px;height:190px;border:1px solid #ffffff30;border-radius:50%;right:-35px;top:-65px}.searchbar{display:flex;gap:8px;max-width:650px}.searchbar input{flex:1}.field,input,select,textarea{width:100%;border:1px solid var(--line);background:#fff;border-radius:11px;padding:11px 12px;outline-color:#76b69a}.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:28px 0 13px}.sectionhead h2{margin:0;font-size:22px;letter-spacing:-.6px}.muted{color:var(--muted);font-size:13px}.chips{display:flex;gap:8px;overflow:auto;padding:2px 0 5px}.chip{white-space:nowrap;background:#fff;color:var(--muted);border:1px solid var(--line);border-radius:30px;padding:8px 13px;font-size:13px}.chip.active{background:var(--g);color:#fff;border-color:var(--g)}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.card{background:#fff;border:1px solid var(--line);border-radius:17px;overflow:hidden;box-shadow:var(--shadow)}.product-photo{height:145px;background:linear-gradient(135deg,#edf4ef,#dcebe1);display:grid;place-items:center;font-size:54px}.cardbody{padding:14px}.product-title{font-weight:800}.price{font-size:19px;font-weight:850;color:var(--g);margin:5px 0}.storeline{display:flex;gap:7px;align-items:center;color:var(--muted);font-size:12px}.store-avatar{width:25px;height:25px;border-radius:8px;background:var(--soft);display:grid;place-items:center}.cardactions{display:flex;gap:7px;margin-top:12px}.cardactions button{flex:1}.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:14px}.panel h3{margin:0 0 14px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stat{padding:16px;background:#f7faf7;border-radius:14px}.stat strong{display:block;font-size:25px;color:var(--g)}label{display:block;font-size:13px;font-weight:750;margin:9px 0 5px}.table{width:100%;border-collapse:collapse;font-size:13px}.table th,.table td{text-align:left;padding:11px 8px;border-bottom:1px solid var(--line)}.table th{color:var(--muted);font-weight:700}.badge{display:inline-block;border-radius:30px;padding:3px 8px;background:var(--soft);color:var(--g);font-size:11px;font-weight:800}.empty{padding:30px;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:16px}.storehero{display:flex;align-items:center;gap:15px;background:white;border:1px solid var(--line);border-radius:18px;padding:18px}.bigavatar{width:66px;height:66px;border-radius:18px;background:var(--soft);display:grid;place-items:center;font-size:32px}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#173f30;color:#fff;padding:12px 18px;border-radius:12px;box-shadow:var(--shadow);z-index:20;display:none;max-width:90vw}.modalback{position:fixed;inset:0;background:#10271dcc;display:none;place-items:center;padding:18px;z-index:10}.modal{background:white;border-radius:20px;padding:22px;max-width:480px;width:100%;max-height:90vh;overflow:auto}.modalhead{display:flex;justify-content:space-between;align-items:center}.modalhead h3{margin:0}.modalclose{background:#f1f4f1;color:#334}.hidden{display:none!important}footer{text-align:center;color:var(--muted);font-size:12px;padding:35px 15px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:1fr}.hero-art{min-height:125px;font-size:65px}.top{flex-wrap:wrap}.nav{order:3;width:100%;margin:0;overflow:auto}.nav button{white-space:nowrap}}
+@media(max-width:520px){.wrap{padding:17px 13px}.top{padding:10px 13px}.grid{gap:9px}.product-photo{height:110px}.cardbody{padding:11px}.cardactions{flex-direction:column}.two,.three{grid-template-columns:1fr}.hero{padding:23px}.hero h1{letter-spacing:-1.2px}.searchbar{flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="top">
+ <div class="logo">A MANO<span>COMPRÁ CERCA. VENDÉ CERCA.</span></div>
+ <nav class="nav">
+  <button id="nav-explore" class="active" onclick="view('explore')">Explorar</button>
+  <button id="nav-store" onclick="view('store')">Mi tienda</button>
+  <button id="nav-orders" onclick="view('orders')">Mis pedidos <span id="orderCount"></span></button>
+  <button id="nav-admin" onclick="view('admin')">Administración</button>
+  <button id="nav-account" onclick="view('account')">Cuenta</button>
+ </nav>
+</div></header>
+<main class="wrap">
+<section id="explore">
+ <div class="hero">
+  <div><div class="eyebrow">El comercio de tu ciudad, más cerca</div><h1>Encontrá lo que buscás. Apoyá lo local.</h1><p>Descubrí productos y comercios de San Rafael en un solo lugar.</p>
+   <div class="searchbar"><input id="search" placeholder="¿Qué estás buscando?" oninput="renderProducts()"><button onclick="renderProducts()">Buscar</button></div>
+  </div><div class="hero-art">🛍️</div>
+ </div>
+ <div class="sectionhead"><h2>Explorá por categoría</h2><span class="muted">San Rafael, Mendoza</span></div>
+ <div class="chips" id="categories"></div>
+ <div class="sectionhead"><h2>Productos cerca tuyo</h2><span class="muted" id="resultCount"></span></div>
+ <div class="grid" id="productGrid"></div>
+</section>
+<section id="store" class="hidden">
+ <div class="sectionhead"><h2>Mi tienda</h2><span class="badge" id="shopModeBadge">Panel de comercio</span></div>
+ <div class="panel">
+  <h3>Información del comercio</h3>
+  <div class="two"><div><label>Nombre del comercio</label><input id="shopName" placeholder="Ej. Mi comercio"></div><div><label>Ciudad</label><input id="shopCity" value="San Rafael"></div></div>
+  <label>Descripción</label><textarea id="shopDesc" rows="2" placeholder="Contá qué ofrecés en tu tienda"></textarea>
+  <div class="two"><div><label>Dirección o zona</label><input id="shopZone" placeholder="Centro, barrio..."></div><div><label>Provincia</label><input id="shopProvince" value="Mendoza"></div></div>
+  <label>WhatsApp (con código de país)</label><input id="shopWhatsapp" placeholder="549260...">
+  <button onclick="saveShop()">Guardar tienda en A MANO</button>
+ </div>
+ <div class="panel"><h3>Publicar un producto</h3>
+  <div class="two"><div><label>Nombre del producto</label><input id="newName" placeholder="Ej. Perfume árabe"></div><div><label>Precio en pesos</label><input id="newPrice" type="number" min="1" placeholder="25000"></div></div>
+  <div class="two"><div><label>Categoría</label><select id="newCategory"><option>Regalos</option><option>Perfumería</option><option>Indumentaria</option><option>Gastronomía</option><option>Hogar</option><option>Servicios</option><option>Otros</option></select></div><div><label>Ícono ilustrativo</label><select id="newEmoji"><option>🎁</option><option>🌸</option><option>👕</option><option>🍰</option><option>🪴</option><option>🛍️</option><option>📚</option></select></div></div>
+  <label>Descripción</label><input id="newDesc" placeholder="Detalles del producto">
+  <label>Fotos del producto (hasta 5)</label>
+  <input id="newPhotos" type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/avif" multiple onchange="previewProductPhotos()">
+  <p class="muted">Elegí hasta 5 fotos. Cada imagen puede pesar hasta 5 MB.</p>
+  <div id="photoPreview" style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0"></div>
+  <button id="publishProductBtn" onclick="addProduct()">Publicar producto</button>
+ </div>
+ <div class="sectionhead"><h2>Mis publicaciones</h2><span class="muted" id="sellerCount"></span></div><div id="sellerProducts" class="grid"></div>
+</section>
+<section id="orders" class="hidden">
+ <div class="sectionhead"><h2>Mis pedidos</h2><span class="badge" id="ordersModeBadge">Pedidos de tu cuenta</span></div>
+ <div id="ordersList"></div>
+</section>
+<section id="admin" class="hidden">
+ <div class="sectionhead"><h2>Administración A MANO</h2><span class="badge">Vista conceptual</span></div>
+ <div class="three"><div class="stat"><span class="muted">Productos publicados</span><strong id="adminProducts">0</strong></div><div class="stat"><span class="muted">Solicitudes de pedido</span><strong id="adminOrders">0</strong></div><div class="stat"><span class="muted">Comercios de muestra</span><strong>3</strong></div></div>
+ <div class="panel" style="margin-top:14px"><h3>Estado del prototipo</h3><p class="muted">Las tiendas y los productos se guardan en Supabase. Los pedidos ya se guardan en Supabase. Los pagos y la mensajería todavía no están integrados.</p><span class="badge">Pedidos conectados · pagos y mensajería pendientes</span></div>
+</section>
+
+<section id="account" class="hidden">
+ <div class="sectionhead"><h2>Cuenta A MANO</h2><span class="badge">Conexión Supabase</span></div>
+ <div class="panel">
+  <h3>1. Conectar la base de datos</h3>
+  <p class="muted">Ingresá la URL del proyecto y la clave Publishable de Supabase. La clave Publishable está diseñada para usarse en el navegador; nunca ingreses una Secret key ni service_role.</p>
+  <label>Project URL</label><input id="supabaseUrl" type="url" placeholder="https://tu-proyecto.supabase.co">
+  <label>Publishable key</label><input id="supabaseKey" type="password" autocomplete="off" placeholder="sb_publishable_...">
+  <button onclick="connectSupabase()">Conectar y guardar</button>
+  <span id="connectionStatus" class="muted" style="display:block;margin-top:10px">Todavía no configurado en este navegador.</span>
+ </div>
+ <div class="panel">
+  <h3>2. Registrarte o iniciar sesión</h3>
+  <label>Nombre (para registrarte)</label><input id="authName" autocomplete="name" placeholder="Tu nombre">
+  <label>Correo electrónico</label><input id="authEmail" type="email" autocomplete="email" placeholder="tu@correo.com">
+  <label>Contraseña</label><input id="authPassword" type="password" autocomplete="current-password" placeholder="Mínimo 6 caracteres">
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px">
+   <button onclick="signUp()">Crear cuenta</button>
+   <button class="secondary" onclick="signIn()">Iniciar sesión</button>
+   <button class="outline" onclick="signOut()">Cerrar sesión</button>
+  </div>
+  <p id="authStatus" class="muted" style="margin-top:12px">Conectá Supabase para continuar.</p>
+ </div>
+ <div class="panel">
+  <h3>Estado de la conexión</h3>
+  <p class="muted">La autenticación, las tiendas y los productos se conectan a Supabase. Los pedidos siguen siendo una demostración local y todavía no se envían al comercio.</p>
+ </div>
+</section>
+
+</main>
+<footer>A MANO · MVP web conectado a Supabase · San Rafael, Mendoza</footer>
+<div id="toast" class="toast"></div>
+<div id="modalback" class="modalback" onclick="if(event.target.id==='modalback')closeModal()"><div class="modal"><div class="modalhead"><h3 id="modalTitle">Solicitar producto</h3><button class="small outline modalclose" onclick="closeModal()">Cerrar</button></div><div id="modalBody"></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const seed=[
+{id:'demo1',name:'Set de regalo artesanal',price:12500,desc:'Una opción especial para regalar.',emoji:'🎁',category:'Regalos',shop:'Casa Nativa',zone:'Centro, San Rafael'},
+{id:'demo2',name:'Perfume oriental',price:28900,desc:'Fragancia intensa para todos los días.',emoji:'🌸',category:'Perfumería',shop:'Esencias del Sur',zone:'San Rafael'},
+{id:'demo3',name:'Remera básica',price:14900,desc:'Cómoda y versátil.',emoji:'👕',category:'Indumentaria',shop:'Punto Urbano',zone:'San Rafael'},
+{id:'demo4',name:'Planta decorativa',price:9900,desc:'Un toque verde para tu espacio.',emoji:'🪴',category:'Hogar',shop:'Casa Nativa',zone:'Centro, San Rafael'}
+];
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+let products=load('amano_web_products',seed), shop=load('amano_web_shop',{name:'',category:'Regalos',desc:'',zone:'',city:'San Rafael',province:'Mendoza',whatsapp:''}), orders=load('amano_web_orders',[]), category='Todos';
+let supabaseClient=null, currentUser=null, currentShop=null, remoteMode=false;
+const cats=['Todos','Regalos','Perfumería','Indumentaria','Gastronomía','Hogar','Servicios','Otros'];
+const $=id=>document.getElementById(id);
+const money=n=>'$'+Number(n||0).toLocaleString('es-AR');
+function persist(){localStorage.setItem('amano_web_products',JSON.stringify(products));localStorage.setItem('amano_web_shop',JSON.stringify(shop));localStorage.setItem('amano_web_orders',JSON.stringify(orders))}
+function toast(s){$('toast').textContent=s;$('toast').style.display='block';setTimeout(()=>$('toast').style.display='none',2600)}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function emojiFor(cat){return ({'Regalos':'🎁','Perfumería':'🌸','Indumentaria':'👕','Gastronomía':'🍰','Hogar':'🪴','Servicios':'🛠️','Otros':'🛍️'})[cat]||'🛍️'}
+function view(v){['explore','store','orders','admin','account'].forEach(x=>$(x).classList.toggle('hidden',x!==v));document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));$('nav-'+v).classList.add('active');if(v==='store')renderSeller();if(v==='orders')renderOrders();if(v==='admin')renderAdmin();window.scrollTo(0,0)}
+function renderCategories(){$('categories').innerHTML=cats.map(c=>`<button class="chip ${c===category?'active':''}" onclick="setCategory('${c}')">${c}</button>`).join('')}
+function setCategory(c){category=c;renderCategories();renderProducts()}
+function productCard(p,manage=false){return `<article class="card"><div class="product-photo">${p.image_url?`<img src="${esc(p.image_url)}" alt="${esc(p.name)}" style="width:100%;height:100%;object-fit:cover">`:esc(p.emoji||emojiFor(p.category))}</div><div class="cardbody"><div class="product-title">${esc(p.name)}</div><div class="muted">${esc(p.description||p.desc||'')}</div><div class="price">${money(p.price)}</div><div class="storeline"><span class="store-avatar">🏪</span>${esc(p.shop_name||p.shop||'Comercio')} · ${esc(p.zone||'San Rafael')}</div><div class="cardactions">${manage?`<button class="outline danger small" onclick="removeProduct('${esc(p.id)}')">Eliminar</button>`:`<button class="small" onclick="openOrder('${esc(p.id)}')">Me interesa</button>`}</div></div></article>`}
+function renderProducts(){let q=$('search').value.toLowerCase().trim();let list=products.filter(p=>(category==='Todos'||p.category===category)&&(!q||[p.name,p.description,p.desc,p.shop_name,p.shop,p.category].join(' ').toLowerCase().includes(q)));$('productGrid').innerHTML=list.map(p=>productCard(p)).join('')||'<div class="empty" style="grid-column:1/-1">No encontramos productos con esos filtros.</div>';$('resultCount').textContent=list.length+' resultados'}
+function syncShopForm(){$('shopName').value=shop.name||'';$('shopDesc').value=shop.description||shop.desc||'';$('shopZone').value=shop.address||shop.zone||'';$('shopWhatsapp').value=shop.whatsapp||'';$('shopCity').value=shop.city||'San Rafael';$('shopProvince').value=shop.province||'Mendoza'}
+function setConnectionStatus(message,good=false){const el=$('connectionStatus');if(el){el.textContent=message;el.style.color=good?'#176b50':'#68776f'}}
+function setAuthStatus(message){const el=$('authStatus');if(el)el.textContent=message}
+function setRemoteBadge(){if($('shopModeBadge'))$('shopModeBadge').textContent=remoteMode?'Conectado a Supabase':'Requiere conexión y sesión'}
+function makeSlug(s){return (s||'mi-comercio').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,48)||'mi-comercio'}
+async function connectSupabase(){
+ const url=$('supabaseUrl').value.trim().replace(/\/+$/,''),key=$('supabaseKey').value.trim();
+ if(!/^https:\/\/[a-zA-Z0-9-]+\.supabase\.co$/.test(url)){setConnectionStatus('Revisá la Project URL. Debe tener el formato https://tu-proyecto.supabase.co');return}
+ if(!key.startsWith('sb_publishable_')){setConnectionStatus('Usá la Publishable key (sb_publishable_). Nunca ingreses Secret ni service_role.');return}
+ if(!window.supabase?.createClient){setConnectionStatus('No se pudo cargar Supabase JS. Revisá internet y recargá.');return}
+ try{localStorage.setItem('amano_supabase_url',url);localStorage.setItem('amano_supabase_publishable_key',key);supabaseClient=window.supabase.createClient(url,key);
+  const {data,error}=await supabaseClient.auth.getSession();if(error)throw error;
+  currentUser=data.session?.user||null;setConnectionStatus('Supabase conectado correctamente.',true);
+  if(currentUser){setAuthStatus('Sesión iniciada: '+currentUser.email);await loadRemoteData()}else{setAuthStatus('Conexión lista. Iniciá sesión para administrar tu tienda.');await loadPublicProducts()}
+  supabaseClient.auth.onAuthStateChange((_event,session)=>{currentUser=session?.user||null;setAuthStatus(currentUser?'Sesión iniciada: '+currentUser.email:'Sesión cerrada.');setTimeout(async()=>{if(currentUser)await loadRemoteData();else{currentShop=null;remoteMode=false;await loadPublicProducts();setRemoteBadge()}},0)});
+ }catch(e){setConnectionStatus('Error de conexión: '+e.message)}
+}
+async function loadPublicProducts(){if(!supabaseClient)return;const {data,error}=await supabaseClient.from('products').select('id,shop_id,name,description,price,stock,image_url,category,is_active,shops(name,city,province)').eq('is_active',true).order('created_at',{ascending:false});if(error){toast('No se pudieron cargar productos: '+error.message);return}products=(data||[]).map(p=>({...p,shop_name:p.shops?.name||'Comercio',zone:[p.shops?.city,p.shops?.province].filter(Boolean).join(', '),emoji:emojiFor(p.category)}));remoteMode=true;renderProducts();renderAdmin();setRemoteBadge()}
+async function loadRemoteData(){if(!supabaseClient||!currentUser)return;await loadPublicProducts();const {data:shops,error}=await supabaseClient.from('shops').select('*').eq('owner_id',currentUser.id).order('created_at',{ascending:true}).limit(1);if(error){toast('No se pudo cargar tu tienda: '+error.message);return}currentShop=shops?.[0]||null;if(currentShop){shop={...currentShop,name:currentShop.name,desc:currentShop.description||'',zone:currentShop.address||'',whatsapp:currentShop.whatsapp||''};const {data:mine,error:pe}=await supabaseClient.from('products').select('*').eq('shop_id',currentShop.id).order('created_at',{ascending:false});if(!pe){const mapped=(mine||[]).map(p=>({...p,shop_name:currentShop.name,zone:[currentShop.city,currentShop.province].filter(Boolean).join(', '),emoji:emojiFor(p.category)}));const ids=new Set(mapped.map(p=>p.id));products=[...mapped,...products.filter(p=>!ids.has(p.id))];}}
+ else{shop={name:'',desc:'',zone:'',city:'San Rafael',province:'Mendoza',whatsapp:''}}
+ await loadOrdersFromSupabase();persist();syncShopForm();renderProducts();renderSeller();renderOrders();renderAdmin();remoteMode=true;setRemoteBadge()}
+function orderTotal(o){const stored=Number(o.total);if(Number.isFinite(stored)&&stored>0)return stored;const unit=Number(o.unit_price_ars??o.price??0);const qty=Number(o.quantity??o.qty??1);return unit*qty}
+async function loadOrdersFromSupabase(){if(!supabaseClient||!currentUser)return;const {data,error}=await supabaseClient.from('orders').select('*').order('created_at',{ascending:false});if(error){toast('No se pudieron cargar los pedidos: '+error.message);return}orders=(data||[]).map(o=>{const p=products.find(x=>String(x.id)===String(o.product_id));const sh=products.find(x=>String(x.shop_id)===String(o.shop_id));const price=Number(o.unit_price_ars)||0,qty=Number(o.quantity)||1;return {...o,product:p?.name||'Producto',shop:p?.shop_name||sh?.shop_name||'Comercio',price,qty,total:orderTotal({...o,price,qty}),delivery:({coordinar:'Coordinar con el comercio',retiro:'Retiro en el local',envio:'Envío a domicilio',punto_acordado:'Punto de encuentro'})[o.delivery_method]||o.delivery_method,message:o.buyer_message,status:({pending:'Pendiente',accepted:'Aceptado',preparing:'Preparando',on_the_way:'En camino',ready_for_pickup:'Listo para retirar',completed:'Completado',cancelled:'Cancelado',rejected:'Rechazado'})[o.status]||o.status,date:new Date(o.created_at).toLocaleString('es-AR') }})}
+async function saveShop(){if(!supabaseClient||!currentUser){toast('Conectate e iniciá sesión para guardar tu tienda.');view('account');return}
+ const name=$('shopName').value.trim(),city=$('shopCity').value.trim(),province=$('shopProvince').value.trim();if(!name||!city||!province){toast('Completá nombre, ciudad y provincia.');return}
+ const payload={owner_id:currentUser.id,name,slug:makeSlug(name)+'-'+currentUser.id.slice(0,8),description:$('shopDesc').value.trim()||null,address:$('shopZone').value.trim()||null,city,province,whatsapp:$('shopWhatsapp').value.trim()||null,is_active:true,updated_at:new Date().toISOString()};
+ let result;if(currentShop){result=await supabaseClient.from('shops').update(payload).eq('id',currentShop.id).select().single()}else{result=await supabaseClient.from('shops').insert(payload).select().single()}
+ if(result.error){toast('No se pudo guardar la tienda: '+result.error.message);return}currentShop=result.data;shop={...result.data,desc:result.data.description||'',zone:result.data.address||''};persist();syncShopForm();renderSeller();toast('¡Tienda guardada en Supabase!');await loadPublicProducts()}
+function previewProductPhotos(){const input=$('newPhotos'),files=Array.from(input.files||[]);if(files.length>5){toast('Podés elegir como máximo 5 fotos.');input.value='';$('photoPreview').innerHTML='';return}for(const f of files){if(!f.type.startsWith('image/')){toast('Solo podés seleccionar imágenes.');input.value='';$('photoPreview').innerHTML='';return}if(f.size>5*1024*1024){toast('Cada foto debe pesar como máximo 5 MB.');input.value='';$('photoPreview').innerHTML='';return}}$('photoPreview').innerHTML=files.map((f,i)=>`<div style="width:64px;height:64px;border-radius:9px;overflow:hidden;border:1px solid #dce5de"><img src="${URL.createObjectURL(f)}" alt="Vista previa ${i+1}" style="width:100%;height:100%;object-fit:cover"></div>`).join('')}
+async function uploadProductPhotos(files){const urls=[];for(const file of files){const ext=(file.name.split('.').pop()||'jpg').toLowerCase().replace(/[^a-z0-9]/g,'')||'jpg';const path=`${currentShop.id}/${crypto.randomUUID()}.${ext}`;const {error}=await supabaseClient.storage.from('product-photos').upload(path,file,{cacheControl:'3600',upsert:false,contentType:file.type||'image/jpeg'});if(error)throw error;const {data}=supabaseClient.storage.from('product-photos').getPublicUrl(path);urls.push(data.publicUrl)}return urls}
+async function addProduct(){if(!supabaseClient||!currentUser){toast('Iniciá sesión para publicar.');view('account');return}if(!currentShop){toast('Primero guardá la información de tu tienda.');return}
+ const name=$('newName').value.trim(),price=Number($('newPrice').value),files=Array.from($('newPhotos').files||[]);if(!name||!Number.isFinite(price)||price<=0){toast('Ingresá nombre y precio válido.');return}if(files.length>5||files.some(f=>!f.type.startsWith('image/')||f.size>5*1024*1024)){toast('Elegí hasta 5 imágenes de máximo 5 MB cada una.');return}
+ const btn=$('publishProductBtn');btn.disabled=true;btn.textContent='Subiendo fotos…';let imageUrls=[];try{if(files.length)imageUrls=await uploadProductPhotos(files)}catch(e){btn.disabled=false;btn.textContent='Publicar producto';toast('No se pudieron subir las fotos: '+e.message);return}
+ const payload={shop_id:currentShop.id,name,price,description:$('newDesc').value.trim()||null,category:$('newCategory').value,stock:1,is_active:true,image_url:imageUrls[0]||null,image_urls:imageUrls};const {data,error}=await supabaseClient.from('products').insert(payload).select().single();if(error){btn.disabled=false;btn.textContent='Publicar producto';toast('Las fotos se subieron, pero no se pudo publicar: '+error.message);return}products.unshift({...data,shop_name:currentShop.name,zone:[currentShop.city,currentShop.province].filter(Boolean).join(', '),emoji:emojiFor(data.category)});['newName','newPrice','newDesc'].forEach(id=>$(id).value='');$('newPhotos').value='';$('photoPreview').innerHTML='';btn.disabled=false;btn.textContent='Publicar producto';renderSeller();renderProducts();renderAdmin();toast('¡Producto publicado con sus fotos en Supabase!')}
+async function removeProduct(id){if(!supabaseClient||!currentUser){toast('Iniciá sesión para administrar tus productos.');return}if(!currentShop){toast('No encontramos tu tienda.');return}const product=products.find(p=>String(p.id)===String(id));if(!product){toast('No encontramos ese producto.');return}if(String(product.shop_id)!==String(currentShop.id)){toast('Solo podés eliminar productos de tu tienda.');return}const {data,error}=await supabaseClient.from('products').delete().eq('id',id).eq('shop_id',currentShop.id).select('id');if(error){toast('No se pudo eliminar: '+error.message);return}if(!data||data.length===0){toast('Supabase no eliminó el producto. Revisaremos los permisos.');return}products=products.filter(p=>String(p.id)!==String(id));renderSeller();renderProducts();renderAdmin();toast('Producto eliminado de Supabase')}
+function renderSeller(){syncShopForm();const mine=currentShop?products.filter(p=>p.shop_id===currentShop.id):[];$('sellerCount').textContent=mine.length+' productos';$('sellerProducts').innerHTML=mine.map(p=>productCard(p,true)).join('')||'<div class="empty" style="grid-column:1/-1">'+(currentUser?'Todavía no publicaste productos. Guardá primero tu tienda.':'Iniciá sesión para administrar tu comercio.')+'</div>'}
+function openOrder(id){let p=products.find(x=>String(x.id)===String(id));if(!p)return;if(!supabaseClient||!currentUser){toast('Para enviar una solicitud, iniciá sesión o creá tu cuenta.');view('account');return}if(!p.shop_id||String(p.id).startsWith('demo')){toast('Este producto de muestra no admite pedidos reales.');return}$('modalTitle').textContent='Me interesa comprar';$('modalBody').innerHTML=`<p><strong>${esc(p.name)}</strong> · ${money(p.price)}</p><label>Tu nombre</label><input id="buyerName" placeholder="Nombre y apellido" value="${esc(currentUser.user_metadata?.full_name||'')}"><label>Cantidad</label><input id="buyerQty" type="number" min="1" max="999" value="1"><label>Cómo preferís recibirlo</label><select id="buyerDelivery"><option value="coordinar">Coordinar con el comercio</option><option value="retiro">Retiro en el local</option><option value="envio">Envío a domicilio</option><option value="punto_acordado">Punto de encuentro</option></select><label>Mensaje (opcional)</label><textarea id="buyerMsg" rows="2" maxlength="2000" placeholder="Quisiera consultar disponibilidad..."></textarea><button id="sendOrderBtn" style="width:100%;margin-top:10px" onclick="submitOrder('${esc(p.id)}')">Enviar solicitud</button><p class="muted">La solicitud se guardará en tu cuenta y podrá verla el comercio.</p>`;$('modalback').style.display='grid'}
+async function submitOrder(id){const p=products.find(x=>String(x.id)===String(id)),name=$('buyerName').value.trim(),qty=Number($('buyerQty').value),delivery=$('buyerDelivery').value,message=$('buyerMsg').value.trim();if(!p||!currentUser||!supabaseClient){toast('Iniciá sesión para enviar la solicitud.');return}if(!name){toast('Ingresá tu nombre');return}if(!Number.isInteger(qty)||qty<1||qty>999){toast('La cantidad debe ser entre 1 y 999.');return}if(!p.shop_id||String(p.id).startsWith('demo')){toast('Este producto no está publicado en Supabase.');return}const btn=$('sendOrderBtn');btn.disabled=true;btn.textContent='Enviando…';const unitPrice=Number(p.price);const total=unitPrice*qty;const payload={buyer_id:currentUser.id,shop_id:p.shop_id,product_id:p.id,quantity:qty,unit_price_ars:unitPrice,total,delivery_method:delivery,buyer_message:('Comprador: '+name+(message?' — '+message:'')),status:'pending'};const {data,error}=await supabaseClient.from('orders').insert(payload).select().single();if(error){btn.disabled=false;btn.textContent='Enviar solicitud';toast('No se pudo guardar el pedido: '+error.message);return}orders.unshift({...data,product:p.name,shop:p.shop_name||'Comercio',price:Number(data.unit_price_ars),qty:data.quantity,total:orderTotal(data),delivery:({coordinar:'Coordinar con el comercio',retiro:'Retiro en el local',envio:'Envío a domicilio',punto_acordado:'Punto de encuentro'})[data.delivery_method],message:data.buyer_message,status:'Pendiente',date:new Date(data.created_at).toLocaleString('es-AR')});closeModal();renderOrders();renderAdmin();toast('¡Solicitud guardada en Supabase!');view('orders')}
+function closeModal(){$('modalback').style.display='none'}
+function renderOrders(){$('orderCount').textContent=orders.length?'('+orders.length+')':'';$('ordersList').innerHTML=orders.map(o=>`<div class="panel"><div style="display:flex;justify-content:space-between;gap:10px"><strong>${esc(o.product)}</strong><span class="badge">${esc(o.status)}</span></div><div class="muted">${esc(o.shop)} · ${esc(o.date)}</div><p>${o.qty} unidad(es) · ${money(orderTotal(o))} · ${esc(o.delivery)}</p><div class="muted">${o.buyer?'Comprador: '+esc(o.buyer)+' · ':''}${o.message?esc(o.message):''}</div></div>`).join('')||'<div class="empty">Todavía no tenés solicitudes de pedido.</div>';if($('ordersModeBadge'))$('ordersModeBadge').textContent=supabaseClient&&currentUser?'Pedidos guardados en Supabase':'Iniciá sesión para ver tus pedidos'}
+function renderAdmin(){$('adminProducts').textContent=products.length;$('adminOrders').textContent=orders.length}
+async function signUp(){if(!supabaseClient){setAuthStatus('Primero configurá la conexión con Supabase.');return}const name=$('authName').value.trim(),email=$('authEmail').value.trim(),password=$('authPassword').value;if(!name||!email||password.length<6){setAuthStatus('Ingresá nombre, correo y una contraseña de al menos 6 caracteres.');return}setAuthStatus('Creando cuenta…');const {data,error}=await supabaseClient.auth.signUp({email,password,options:{data:{full_name:name}}});if(error){setAuthStatus('No se pudo crear la cuenta: '+error.message);return}if(data.session){currentUser=data.user;setAuthStatus('¡Cuenta creada! '+data.user.email);await loadRemoteData()}else setAuthStatus('Registro enviado. Confirmá tu correo y después iniciá sesión.')}
+async function signIn(){if(!supabaseClient){setAuthStatus('Primero configurá la conexión con Supabase.');return}const email=$('authEmail').value.trim(),password=$('authPassword').value;if(!email||!password){setAuthStatus('Completá correo y contraseña.');return}setAuthStatus('Iniciando sesión…');const {data,error}=await supabaseClient.auth.signInWithPassword({email,password});if(error){setAuthStatus('No se pudo iniciar sesión: '+error.message);return}currentUser=data.user;setAuthStatus('Sesión iniciada: '+data.user.email);await loadRemoteData()}
+async function signOut(){if(!supabaseClient){setAuthStatus('No hay una conexión configurada.');return}const {error}=await supabaseClient.auth.signOut();if(error){setAuthStatus('No se pudo cerrar sesión: '+error.message);return}currentUser=null;currentShop=null;setAuthStatus('Sesión cerrada.');await loadPublicProducts();renderSeller()}
+function restoreSupabaseConfig(){const url=localStorage.getItem('amano_supabase_url')||'',key=localStorage.getItem('amano_supabase_publishable_key')||'';if(url)$('supabaseUrl').value=url;if(key)$('supabaseKey').value=key;if(url&&key)connectSupabase()}
+renderCategories();renderProducts();renderOrders();renderSeller();renderAdmin();restoreSupabaseConfig();
+
+</script>
+</body></html>
